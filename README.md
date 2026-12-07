@@ -16,4 +16,4 @@
 * **Window Managers:** i3, Sway, And more!
 
 ## Download
-Grab the latest ISO image (`libreon-0.1.0-alpha.iso`) and `SHA256SUMS.txt` from the **[Releases](https://github.com/filiqkaluga20-del/Libreon-Linux/releases)** page.
+Grab the latest ISO image (`libreon-1.0.iso`) and `SHA256SUMS.txt` from the **[Releases](https://github.com/filiqkaluga20-del/Libreon-Linux/releases)** page.
