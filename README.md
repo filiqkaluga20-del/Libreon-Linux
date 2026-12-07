@@ -12,8 +12,8 @@
 * **Minimalist Approach:** Automatically purges unused live-session packages (like GNOME/GDM) when installing lighter environments.
 
 ## Supported Environments
-* **Desktop Environments:** GNOME, KDE Plasma, XFCE, Cinnamon, MATE, Budgie, LXQt
-* **Window Managers:** i3, Sway
+* **Desktop Environments:** GNOME, KDE Plasma, XFCE, Cinnamon, MATE, Budgie, LXQt. And more!
+* **Window Managers:** i3, Sway, And more!
 
 ## Download
 Grab the latest ISO image (`libreon-0.1.0-alpha.iso`) and `SHA256SUMS.txt` from the **[Releases](https://github.com/filiqkaluga20-del/Libreon-Linux/releases)** page.
