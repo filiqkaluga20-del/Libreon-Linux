@@ -18,7 +18,7 @@
 - **Bare-bones:** Minimal / No DE (TTY only).
 
 ## Download
-Grab the latest ISO image (`libreon-1.1.iso`) and `SHA256SUMS.txt` from the **[Releases](https://github.com/filiqkaluga20-del/Libreon-Linux/releases)** page.
+Grab the latest ISO image (`libreon-1.1hotfix2.iso`) and `SHA256SUMS.txt` from the **[Releases](https://github.com/filiqkaluga20-del/Libreon-Linux/releases)** page.
 
 Verify the checksum before flashing:
 ```bash
