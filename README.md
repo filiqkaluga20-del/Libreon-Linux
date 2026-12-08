@@ -1,7 +1,7 @@
 # Libreon
 
 ![Base](https://img.shields.io/badge/Base-Debian%2013-A81D33?style=flat-square&logo=debian&logoColor=white)
-![Version](https://img.shields.io/badge/Version-1.1-52E0A1?style=flat-square)
+![Version](https://img.shields.io/badge/Version-1.1-Hotfix-2-52E0A1?style=flat-square)
 ![Arch](https://img.shields.io/badge/Arch-amd64-blue?style=flat-square)
 
 **Libreon** is a clean, minimalist Linux distribution based on **Debian 13 (Trixie)**, featuring a customized **Calamares** installer, an out-of-the-box multi-desktop selector, and lightweight post-install tooling.
