@@ -8,7 +8,7 @@
 
 ## Key Features
 - **Multi-DE Installer & Extras:** Choose your preferred Desktop Environment, Window Manager, or **Minimal / No DE (TTY only)** during installation, plus optional checkboxes for **Flatpak + Flathub**, **Gaming & Vulkan Tools**, **Source Build Tools**, and **UFW Firewall**.
-- **Clean Aesthetic:** Persistent Libreon branding across updates, custom GRUB and Plymouth boot themes, customized `fastfetch`, and distraction-free login screens (LightDM / SDDM).
+- **Clean Aesthetic:** Persistent Libreon branding across updates, custom GRUB, customized `fastfetch`, and distraction-free login screens (LightDM / SDDM).
 - **Minimalist & Snappy:** Preconfigured **ZRAM** (`zstd`) by default, `libreon-setup` post-install TUI, and automatic purging of unused live-session packages (like GNOME/GDM) when installing lighter environments.
 - **VM-Ready:** Includes `spice-vdagent` out of the box for KVM/QEMU clipboard sharing and display auto-resizing.
 
